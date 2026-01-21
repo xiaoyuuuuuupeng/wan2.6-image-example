@@ -1,0 +1,9 @@
+
+### 文生图
+GET http://localhost:8999/api/text2image
+
+### 图生图
+GET http://localhost:8999/api/image2image
+
+
+
